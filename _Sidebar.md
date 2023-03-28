@@ -1,4 +1,4 @@
-- [Home](Home.md)
-- [Menu](Menu.md)
-    - [Menu.menu](Menu.md#Menu-class)
-- [Menu_old](Menu_old.md)
+- [Home](/Home)
+- [Menu](/Menu)
+    - [Menu.menu](/Menu#Menu-class)
+- [Menu_old](/Menu_old)
