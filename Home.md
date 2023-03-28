@@ -1,5 +1,5 @@
 # Simple Console Menu Wiki
 
 ## Table of Contents
-- [Menu](/Menu)
-- [Menu_old](/Menu_old)
+- [Menu](/mikeee1/simple-console-menu/wiki/Menu)
+- [Menu_old](/mikeee1/simple-console-menu/wiki/Menu_old)

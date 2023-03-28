@@ -1,4 +1,4 @@
-- [Home](/Home)
-- [Menu](/Menu)
-    - [Menu.menu](/Menu#Menu-class)
-- [Menu_old](/Menu_old)
+- [Home](/mikeee1/simple-console-menu/wiki/Home)
+- [Menu](/mikeee1/simple-console-menu/wiki/Menu)
+    - [Menu.menu](/mikeee1/simple-console-menu/wiki/Menu#Menu-class)
+- [Menu_old](/mikeee1/simple-console-menu/wiki/Menu_old)
